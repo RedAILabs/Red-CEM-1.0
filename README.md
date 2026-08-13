@@ -37,4 +37,4 @@
 ### Brand Protection
 - **"RED"™** is a trademark of Red Research Private Limited
 - Commercial use of these names requires explicit written permission
-
+- See [NOTICE](NOTICE.txt) file for detailed trademark information
