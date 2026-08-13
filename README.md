@@ -28,11 +28,10 @@
 
 ---
 
-Licensing
+## Licensing
 Code License
-Red CEM 1.0: Licensed under AGPL-3.0
-Future Versions (Red CEM 2+): Will be proprietary and licensed separately
-Brand Protection
-"RED"™ is trademark of Red Research Private Limited
-Commercial use of these names requires explicit written permission
-See NOTICE file for detailed trademark information
+Red CEM 1.0: Licensed under AGPL-3.0.
+Future Versions (Red CEM 2+): Will be proprietary and licensed separately.
+### Brand Protection
+"RED"™ is trademark of Red Research Private Limited.
+Commercial use of these names requires explicit written permission.
