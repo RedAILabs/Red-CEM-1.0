@@ -1,0 +1,13 @@
+RED™ CEM-1.0
+Copyright 2026 Shubham Modi
+
+TRADEMARK NOTICE
+
+"RED" and "CRIMSON" are trademarks of Shubham Modi.
+
+LICENSING:
+- CEM-1.0: AGPL-3.0 License
+- CEM 2+: Proprietary
+- Trademarks: All rights reserved
+
+Contact: redresearchpvtltd@gmail.com
